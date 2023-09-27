@@ -57,7 +57,7 @@ def wishMe():
         speech("Hello,Good Evening")
 
 def weather():
-    api_key="REMOVED_API_KEY"
+    api_key="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
     base_url="https://api.openweathermap.org/data/2.5/weather?"
     speech('Which city?')
     city_name = listening()
